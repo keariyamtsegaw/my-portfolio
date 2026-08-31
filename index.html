@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio project// keariyam Tsegaw</title>
+    <link rel="stylesheet" href="style.css" class="css">
+</head>
+<body>
+<header>
+    <div class="logo">Keari web.co</div>
+   <div class="navbar">
+    <nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+     <div class="dropdown">
+       <li><a href="#">Projects ▼</a></li>
+        <div class="dropdown-content">
+              <li><a href="#projects">E-Commerce</a></li>
+            <li><a href="#projects">Dashboard</a></li>
+            <li><a href="#projects">Startup App</a></li>
+        </div>
+     </div>
+        <li><a href="#quote">Quote</a></li>
+        <li><a href="#contactus">Contact us</a></li>
+    </ul>
+</nav>
+   </div>
+</header>
+<section id="home" class="hero">
+    <h6>FRONT-END DEVELOPER • CREATIVE THINKER</h6>
+    <h1>Keariyam</br> Tsegaw</h1>
+    <h2>Building websites that satisfy my clients</h2>
+    <p>I create modern responsive and engaging websiites.</p>
+     <a href="#" class="btn">Explore My Work</a>
+</section>
+
+<section id="about">
+<section class="about-section">
+
+    <div class="video-container">
+        <h2>Introduction Video</h2>
+        <video controls width="500">
+            <source src="videos/intro.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="about-container">
+        <img src="image/profile.jpg" alt="Keariyam Tsegaw" class="about-photo">
+        <h2>About Me</h2>
+        <p>I am a frontend developer passionate about building responsive,
+            accessible and attractive websites using HTML5, CSS3 and JavaScript.
+            My mission is to help businesses establish a strong digital presence.</p>
+    </div>
+
+</section>
+
+</section>
+<section id="skills">
+    <div class="skills">
+        <h2>Technical Skill Matrix</h2>
+        <table>
+            <tr>
+                <th>Skill Name</th>
+                <th>Core Technology Stack</th>
+                 <th>Proficiency Level</th>
+            </tr>
+            <tr>
+                <td>HTML 5</td>
+                <td>Semantic Architecture & SEO Baseline</td>
+                <td>Expert</td>
+            </tr>
+             <tr>
+                <td>CSS3</td>
+                <td>Grid, Flexbox, Dynamic Animations</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>JAVA Script</td>
+                <td>DOM API, Async Handling, Logic Control</td>
+                <td>Intermediate</td>
+            </tr>
+        </table>
+    </div>
+</section>
+<section id="projects">
+    <div class="tittle">
+        <h6>Featured Work</h6>
+        <h2>Recent Projects</h2>
+    </div>
+    <div class="projects">
+        <div class="card">GreenLeaf Marketplace</div>
+        <div class="card">Nova Finance Dashboard</div>
+        <div class="card">Titan Fitness </br>Customer Service Page</div>
+        <div class="card">Zenith Studio</div>
+    </div>
+</section>
+<section id="projects-gallery">
+     <div class="title">
+        <h2>Projects Gallery</h2>
+    </div>
+    <div class="services">
+      <div class="card">
+        <h3>E-Commerce Platform</h3>
+        <p>Online shopping experience with responsive design.</p>
+    </div>
+
+    <div class="card">
+        <h3>Corporate Dashboard</h3>
+        <p>Business analytics and management dashboard.</p>
+    </div>
+    <div class="card">
+        <h3>Startup Landing Page</h3>
+        <p>Marketing website focused on conversions.</p>
+    </div>
+</div>
+
+    </div>
+</section>
+<section id="quote">
+
+    <div class="title">
+        <h6>Project Pricing</h6>
+        <h2>Project Quote Calculator</h2>
+    </div>
+
+    <div class="contact-form">
+
+        <select id="service">
+            <option value="20">Web Design</option>
+            <option value="30">Front-End Development</option>
+            <option value="25">Performance Optimization</option>
+        </select>
+
+        <input type="number"
+               id="hours"
+               placeholder="Estimated Hours">
+
+        <button onclick="calculateQuote()">
+            Calculate Quote
+        </button>
+
+        <h3 id="quoteResult"></h3>
+
+    </div>
+
+</section>
+<section id="contactus">
+    <div class="title">
+        <h6>Let's Connect</h6>
+        <h2>Get In Touch</h2>
+    </div>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Tell me about your project"></textarea>
+        <button>Send Message</button>
+    </form>
+</section>
+<footer>© 2026 Keari web co.</footer>
+<script src="script.js"></script>
+</body>
+</html>
